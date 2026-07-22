@@ -34,6 +34,11 @@ public class Expense {
     @JoinColumn(name = "group_id", nullable = false)
     private Group group;
 
+    @Enumerated(EnumType.STRING)
+    @Column(name = "split_type", nullable = false, length = 20)
+    @Builder.Default
+    private SplitType splitType = SplitType.EQUAL;
+
     @Column(nullable = false, length = 3)
     @Builder.Default
     private String currency = "USD";

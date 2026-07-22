@@ -4,6 +4,7 @@ D:\1..project\tripsplit\src\main\java\com\tripsplit\config\ValidationConfig.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\constants\AppConstants.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\controller\ActivityController.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\controller\DashboardController.java
+D:\1..project\tripsplit\src\main\java\com\tripsplit\controller\ExpenseController.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\controller\HealthController.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\controller\NotificationController.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\controller\ReceiptController.java
@@ -13,6 +14,7 @@ D:\1..project\tripsplit\src\main\java\com\tripsplit\dto\response\ActivityRespons
 D:\1..project\tripsplit\src\main\java\com\tripsplit\dto\response\ApiResponse.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\dto\response\BalanceResponse.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\dto\response\DashboardResponse.java
+D:\1..project\tripsplit\src\main\java\com\tripsplit\dto\response\ExpenseResponse.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\dto\response\MemberBalance.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\dto\response\NotificationResponse.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\dto\response\ReceiptResponse.java
@@ -29,6 +31,7 @@ D:\1..project\tripsplit\src\main\java\com\tripsplit\entity\package-info.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\entity\Receipt.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\entity\Settlement.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\entity\SettlementTransaction.java
+D:\1..project\tripsplit\src\main\java\com\tripsplit\entity\SplitType.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\entity\User.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\exception\BadRequestException.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\exception\DuplicateResourceException.java
@@ -38,6 +41,7 @@ D:\1..project\tripsplit\src\main\java\com\tripsplit\exception\UnauthorizedExcept
 D:\1..project\tripsplit\src\main\java\com\tripsplit\mapper\package-info.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\repository\ActivityRepository.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\repository\ExpenseRepository.java
+D:\1..project\tripsplit\src\main\java\com\tripsplit\repository\ExpenseSpecification.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\repository\GroupMemberRepository.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\repository\GroupRepository.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\repository\NotificationRepository.java
@@ -48,6 +52,7 @@ D:\1..project\tripsplit\src\main\java\com\tripsplit\repository\UserRepository.ja
 D:\1..project\tripsplit\src\main\java\com\tripsplit\security\SecurityConfig.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\service\ActivityService.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\service\DashboardService.java
+D:\1..project\tripsplit\src\main\java\com\tripsplit\service\ExpenseService.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\service\impl\package-info.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\service\NotificationService.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\service\package-info.java

@@ -7,8 +7,10 @@ com\tripsplit\constants\AppConstants.class
 com\tripsplit\service\DashboardService.class
 com\tripsplit\dto\response\SettlementResponse.class
 com\tripsplit\dto\response\ApiResponse.class
+com\tripsplit\entity\SplitType.class
 com\tripsplit\exception\GlobalExceptionHandler.class
 com\tripsplit\service\ReceiptService.class
+com\tripsplit\controller\ExpenseController.class
 com\tripsplit\entity\SettlementTransaction$SettlementTransactionBuilder.class
 com\tripsplit\exception\UnauthorizedException.class
 com\tripsplit\entity\Notification.class
@@ -48,6 +50,7 @@ com\tripsplit\config\ValidationConfig.class
 com\tripsplit\entity\Settlement$SettlementStatus.class
 com\tripsplit\repository\ReceiptRepository.class
 com\tripsplit\TripSplitApplication.class
+com\tripsplit\dto\response\ExpenseResponse.class
 com\tripsplit\entity\ExpenseShare$ExpenseShareBuilder.class
 com\tripsplit\repository\ActivityRepository.class
 com\tripsplit\dto\response\ApiResponse$ApiResponseBuilder.class
@@ -60,8 +63,10 @@ com\tripsplit\entity\SettlementTransaction.class
 com\tripsplit\entity\GroupMember$MemberRole.class
 com\tripsplit\entity\Group.class
 com\tripsplit\repository\UserRepository.class
+com\tripsplit\dto\response\ExpenseResponse$ExpenseResponseBuilder.class
 com\tripsplit\dto\response\ReceiptResponse.class
 com\tripsplit\exception\ResourceNotFoundException.class
+com\tripsplit\repository\ExpenseSpecification.class
 com\tripsplit\entity\Activity$ActivityAction.class
 com\tripsplit\entity\Activity$ActivityBuilder.class
 com\tripsplit\service\SettlementService.class
@@ -71,6 +76,7 @@ com\tripsplit\controller\NotificationController.class
 com\tripsplit\dto\response\ActivityResponse$ActivityResponseBuilder.class
 com\tripsplit\controller\ReceiptController.class
 com\tripsplit\repository\package-info.class
+com\tripsplit\service\ExpenseService.class
 com\tripsplit\dto\response\BalanceResponse.class
 com\tripsplit\mapper\package-info.class
 com\tripsplit\config\OpenApiConfig.class
