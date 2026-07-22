@@ -13,6 +13,7 @@ public final class AppConstants {
     public static final String GROUPS_PATH = "/groups";
     public static final String EXPENSES_PATH = "/expenses";
     public static final String SETTLEMENTS_PATH = "/settlements";
+    public static final String NOTIFICATIONS_PATH = "/notifications";
 
     // Security
     public static final String TOKEN_PREFIX = "Bearer ";
