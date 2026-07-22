@@ -26,7 +26,7 @@ import java.nio.file.Path;
 @RestController
 @RequestMapping("/expenses/{expenseId}/receipt")
 @RequiredArgsConstructor
-@Tag(name = "Receipts", description = "Receipt upload and retrieval APIs for expenses")
+@Tag(name = "Expenses", description = "Receipt upload and retrieval APIs for expenses")
 @SecurityRequirement(name = "Bearer Authentication")
 public class ReceiptController {
 

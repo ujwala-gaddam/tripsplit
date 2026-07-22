@@ -1,6 +1,7 @@
 package com.tripsplit.dto.response;
 
 import com.fasterxml.jackson.annotation.JsonInclude;
+import io.swagger.v3.oas.annotations.media.Schema;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;
@@ -13,20 +14,27 @@ import java.time.LocalDateTime;
 @NoArgsConstructor
 @AllArgsConstructor
 @JsonInclude(JsonInclude.Include.NON_NULL)
+@Schema(description = "Standard API response wrapper")
 public class ApiResponse<T> {
 
+    @Schema(description = "Indicates whether the request was successful", example = "true")
     @Builder.Default
     private boolean success = true;
 
+    @Schema(description = "Human-readable response message", example = "Operation completed successfully")
     private String message;
 
+    @Schema(description = "Response payload data")
     private T data;
 
+    @Schema(description = "Validation errors or additional error details")
     private Object errors;
 
+    @Schema(description = "Response timestamp", example = "2026-07-22T12:00:00")
     @Builder.Default
     private LocalDateTime timestamp = LocalDateTime.now();
 
+    @Schema(description = "Request path that generated this response", example = "/api/v1/groups/1/balances")
     private String path;
 
     /**

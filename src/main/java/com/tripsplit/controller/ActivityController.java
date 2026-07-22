@@ -20,7 +20,7 @@ import java.util.List;
 @RestController
 @RequestMapping("/groups/{groupId}")
 @RequiredArgsConstructor
-@Tag(name = "Activities", description = "Activity history APIs for groups")
+@Tag(name = "Groups", description = "Group activity history APIs")
 @SecurityRequirement(name = "Bearer Authentication")
 public class ActivityController {
 
