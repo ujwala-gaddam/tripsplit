@@ -15,6 +15,7 @@ public final class AppConstants {
     public static final String SETTLEMENTS_PATH = "/settlements";
     public static final String NOTIFICATIONS_PATH = "/notifications";
     public static final String ACTIVITIES_PATH = "/activities";
+    public static final String RECEIPTS_PATH = "/receipts";
 
     // Security
     public static final String TOKEN_PREFIX = "Bearer ";
@@ -43,4 +44,12 @@ public final class AppConstants {
 
     // Currency
     public static final String DEFAULT_CURRENCY = "USD";
+
+    // File Upload
+    public static final String DEFAULT_UPLOAD_DIR = "uploads";
+    public static final long MAX_FILE_SIZE = 10 * 1024 * 1024; // 10 MB
+    public static final String[] ALLOWED_CONTENT_TYPES = {
+            "image/jpeg", "image/png", "image/gif", "image/bmp",
+            "image/webp", "application/pdf"
+    };
 }

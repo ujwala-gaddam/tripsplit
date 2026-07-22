@@ -7,6 +7,13 @@ spring:
   application:
     name: tripsplit
 
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 10MB
+      max-request-size: 10MB
+      resolve-lazily: false
+
   datasource:
     url: jdbc:postgresql://localhost:5432/tripsplit
     username: postgres
@@ -50,6 +57,8 @@ spring:
 
 # Application-specific settings
 app:
+  receipt:
+    upload-dir: ${RECEIPT_UPLOAD_DIR:uploads}
   jwt:
     secret: ${JWT_SECRET:a2V5X2Zvcl90cmlwc3BsaXRfand0X3NpZ25pbmdfYW5kX3ZhbGlkYXRpb25fc2VjcmV0}
     expiration-ms: 86400000 # 24 hours

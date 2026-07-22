@@ -6,6 +6,7 @@ D:\1..project\tripsplit\src\main\java\com\tripsplit\controller\ActivityControlle
 D:\1..project\tripsplit\src\main\java\com\tripsplit\controller\DashboardController.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\controller\HealthController.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\controller\NotificationController.java
+D:\1..project\tripsplit\src\main\java\com\tripsplit\controller\ReceiptController.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\controller\SettlementController.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\dto\response\ActiveGroupProjection.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\dto\response\ActivityResponse.java
@@ -14,6 +15,7 @@ D:\1..project\tripsplit\src\main\java\com\tripsplit\dto\response\BalanceResponse
 D:\1..project\tripsplit\src\main\java\com\tripsplit\dto\response\DashboardResponse.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\dto\response\MemberBalance.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\dto\response\NotificationResponse.java
+D:\1..project\tripsplit\src\main\java\com\tripsplit\dto\response\ReceiptResponse.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\dto\response\RecentExpenseProjection.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\dto\response\SettlementResponse.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\dto\response\SettlementTransactionResponse.java
@@ -24,6 +26,7 @@ D:\1..project\tripsplit\src\main\java\com\tripsplit\entity\Group.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\entity\GroupMember.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\entity\Notification.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\entity\package-info.java
+D:\1..project\tripsplit\src\main\java\com\tripsplit\entity\Receipt.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\entity\Settlement.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\entity\SettlementTransaction.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\entity\User.java
@@ -39,6 +42,7 @@ D:\1..project\tripsplit\src\main\java\com\tripsplit\repository\GroupMemberReposi
 D:\1..project\tripsplit\src\main\java\com\tripsplit\repository\GroupRepository.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\repository\NotificationRepository.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\repository\package-info.java
+D:\1..project\tripsplit\src\main\java\com\tripsplit\repository\ReceiptRepository.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\repository\SettlementRepository.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\repository\UserRepository.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\security\SecurityConfig.java
@@ -47,6 +51,7 @@ D:\1..project\tripsplit\src\main\java\com\tripsplit\service\DashboardService.jav
 D:\1..project\tripsplit\src\main\java\com\tripsplit\service\impl\package-info.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\service\NotificationService.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\service\package-info.java
+D:\1..project\tripsplit\src\main\java\com\tripsplit\service\ReceiptService.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\service\SettlementService.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\TripSplitApplication.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\util\package-info.java
