@@ -4,6 +4,8 @@ import jakarta.persistence.*;
 import lombok.*;
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.List;
 
 @Entity
 @Table(name = "settlements")
@@ -40,6 +42,10 @@ public class Settlement {
 
     @Column(name = "completed_at")
     private LocalDateTime completedAt;
+
+    @OneToMany(mappedBy = "settlement", cascade = CascadeType.ALL, orphanRemoval = true)
+    @Builder.Default
+    private List<SettlementTransaction> transactions = new ArrayList<>();
 
     public enum SettlementStatus {
         PENDING, COMPLETED, CANCELLED
