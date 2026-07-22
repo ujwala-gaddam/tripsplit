@@ -8,6 +8,7 @@ import com.tripsplit.entity.*;
 import com.tripsplit.exception.BadRequestException;
 import com.tripsplit.exception.ResourceNotFoundException;
 import com.tripsplit.exception.UnauthorizedException;
+import com.tripsplit.entity.Activity;
 import com.tripsplit.repository.ExpenseRepository;
 import com.tripsplit.repository.GroupMemberRepository;
 import com.tripsplit.repository.SettlementRepository;
@@ -31,6 +32,7 @@ public class SettlementService {
     private final ExpenseRepository expenseRepository;
     private final GroupMemberRepository groupMemberRepository;
     private final UserRepository userRepository;
+    private final ActivityService activityService;
 
     /**
      * Calculates the net balance for each member in a group.
@@ -213,6 +215,13 @@ public class SettlementService {
 
         // Persist (cascade will save transactions)
         Settlement savedSettlement = settlementRepository.save(settlement);
+
+        // Log the settlement completion activity
+        String description = String.format("%s settled all balances (total: $%.2f)",
+                currentUser.getDisplayName() != null ? currentUser.getDisplayName() : currentUser.getUsername(),
+                totalAmount);
+        activityService.logActivity(groupId, currentUserId,
+                Activity.ActivityAction.SETTLEMENT_COMPLETED, description);
 
         return toSettlementResponse(savedSettlement);
     }

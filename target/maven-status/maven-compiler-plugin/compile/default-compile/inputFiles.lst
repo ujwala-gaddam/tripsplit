@@ -2,11 +2,13 @@ D:\1..project\tripsplit\src\main\java\com\tripsplit\config\CorsConfig.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\config\OpenApiConfig.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\config\ValidationConfig.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\constants\AppConstants.java
+D:\1..project\tripsplit\src\main\java\com\tripsplit\controller\ActivityController.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\controller\DashboardController.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\controller\HealthController.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\controller\NotificationController.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\controller\SettlementController.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\dto\response\ActiveGroupProjection.java
+D:\1..project\tripsplit\src\main\java\com\tripsplit\dto\response\ActivityResponse.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\dto\response\ApiResponse.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\dto\response\BalanceResponse.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\dto\response\DashboardResponse.java
@@ -15,6 +17,7 @@ D:\1..project\tripsplit\src\main\java\com\tripsplit\dto\response\NotificationRes
 D:\1..project\tripsplit\src\main\java\com\tripsplit\dto\response\RecentExpenseProjection.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\dto\response\SettlementResponse.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\dto\response\SettlementTransactionResponse.java
+D:\1..project\tripsplit\src\main\java\com\tripsplit\entity\Activity.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\entity\Expense.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\entity\ExpenseShare.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\entity\Group.java
@@ -30,6 +33,7 @@ D:\1..project\tripsplit\src\main\java\com\tripsplit\exception\GlobalExceptionHan
 D:\1..project\tripsplit\src\main\java\com\tripsplit\exception\ResourceNotFoundException.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\exception\UnauthorizedException.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\mapper\package-info.java
+D:\1..project\tripsplit\src\main\java\com\tripsplit\repository\ActivityRepository.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\repository\ExpenseRepository.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\repository\GroupMemberRepository.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\repository\GroupRepository.java
@@ -38,6 +42,7 @@ D:\1..project\tripsplit\src\main\java\com\tripsplit\repository\package-info.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\repository\SettlementRepository.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\repository\UserRepository.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\security\SecurityConfig.java
+D:\1..project\tripsplit\src\main\java\com\tripsplit\service\ActivityService.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\service\DashboardService.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\service\impl\package-info.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\service\NotificationService.java

@@ -13,12 +13,14 @@ com\tripsplit\entity\Notification.class
 com\tripsplit\entity\package-info.class
 com\tripsplit\entity\Notification$NotificationType.class
 com\tripsplit\entity\GroupMember$GroupMemberBuilder.class
+com\tripsplit\dto\response\ActivityResponse.class
 com\tripsplit\dto\response\RecentExpenseProjection.class
 com\tripsplit\service\impl\package-info.class
 com\tripsplit\dto\response\MemberBalance$MemberBalanceBuilder.class
 com\tripsplit\dto\response\NotificationResponse.class
 com\tripsplit\repository\NotificationRepository.class
 com\tripsplit\entity\Settlement$SettlementBuilder.class
+com\tripsplit\service\ActivityService.class
 com\tripsplit\repository\ExpenseRepository.class
 com\tripsplit\exception\DuplicateResourceException.class
 com\tripsplit\entity\Notification$NotificationBuilder.class
@@ -26,6 +28,7 @@ com\tripsplit\exception\BadRequestException.class
 com\tripsplit\service\package-info.class
 com\tripsplit\dto\response\ActiveGroupProjection.class
 com\tripsplit\dto\response\NotificationResponse$NotificationResponseBuilder.class
+com\tripsplit\controller\ActivityController.class
 com\tripsplit\dto\response\DashboardResponse.class
 com\tripsplit\dto\response\SettlementResponse$SettlementResponseBuilder.class
 com\tripsplit\util\package-info.class
@@ -41,6 +44,7 @@ com\tripsplit\config\ValidationConfig.class
 com\tripsplit\entity\Settlement$SettlementStatus.class
 com\tripsplit\TripSplitApplication.class
 com\tripsplit\entity\ExpenseShare$ExpenseShareBuilder.class
+com\tripsplit\repository\ActivityRepository.class
 com\tripsplit\dto\response\ApiResponse$ApiResponseBuilder.class
 com\tripsplit\util\SecurityUtil.class
 com\tripsplit\dto\response\MemberBalance.class
@@ -52,9 +56,13 @@ com\tripsplit\entity\GroupMember$MemberRole.class
 com\tripsplit\entity\Group.class
 com\tripsplit\repository\UserRepository.class
 com\tripsplit\exception\ResourceNotFoundException.class
+com\tripsplit\entity\Activity$ActivityAction.class
+com\tripsplit\entity\Activity$ActivityBuilder.class
 com\tripsplit\service\SettlementService.class
 com\tripsplit\entity\Expense$ExpenseBuilder.class
+com\tripsplit\entity\Activity.class
 com\tripsplit\controller\NotificationController.class
+com\tripsplit\dto\response\ActivityResponse$ActivityResponseBuilder.class
 com\tripsplit\repository\package-info.class
 com\tripsplit\dto\response\BalanceResponse.class
 com\tripsplit\mapper\package-info.class
