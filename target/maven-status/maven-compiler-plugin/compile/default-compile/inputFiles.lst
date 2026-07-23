@@ -34,6 +34,7 @@ D:\1..project\tripsplit\src\main\java\com\tripsplit\entity\SettlementTransaction
 D:\1..project\tripsplit\src\main\java\com\tripsplit\entity\SplitType.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\entity\User.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\exception\BadRequestException.java
+D:\1..project\tripsplit\src\main\java\com\tripsplit\exception\BusinessException.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\exception\DuplicateResourceException.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\exception\GlobalExceptionHandler.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\exception\ResourceNotFoundException.java

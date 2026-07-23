@@ -86,3 +86,4 @@ com\tripsplit\entity\User.class
 com\tripsplit\entity\Expense.class
 com\tripsplit\repository\GroupRepository.class
 com\tripsplit\dto\response\SettlementTransactionResponse$SettlementTransactionResponseBuilder.class
+com\tripsplit\exception\BusinessException.class

@@ -6,6 +6,7 @@ import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;
 import lombok.NoArgsConstructor;
+import org.springframework.http.HttpStatus;
 
 import java.time.LocalDateTime;
 
@@ -20,6 +21,12 @@ public class ApiResponse<T> {
     @Schema(description = "Indicates whether the request was successful", example = "true")
     @Builder.Default
     private boolean success = true;
+
+    @Schema(description = "HTTP status code", example = "200")
+    private Integer status;
+
+    @Schema(description = "Machine-readable error code for categorising errors", example = "RESOURCE_NOT_FOUND")
+    private String errorCode;
 
     @Schema(description = "Human-readable response message", example = "Operation completed successfully")
     private String message;
@@ -37,12 +44,15 @@ public class ApiResponse<T> {
     @Schema(description = "Request path that generated this response", example = "/api/v1/groups/1/balances")
     private String path;
 
+    // ---- Static factory methods ----
+
     /**
      * Creates a success response with data.
      */
     public static <T> ApiResponse<T> success(T data) {
         return ApiResponse.<T>builder()
                 .success(true)
+                .status(HttpStatus.OK.value())
                 .message("Operation completed successfully")
                 .data(data)
                 .build();
@@ -54,6 +64,7 @@ public class ApiResponse<T> {
     public static <T> ApiResponse<T> success(T data, String message) {
         return ApiResponse.<T>builder()
                 .success(true)
+                .status(HttpStatus.OK.value())
                 .message(message)
                 .data(data)
                 .build();
@@ -65,6 +76,7 @@ public class ApiResponse<T> {
     public static <T> ApiResponse<T> success(String message) {
         return ApiResponse.<T>builder()
                 .success(true)
+                .status(HttpStatus.OK.value())
                 .message(message)
                 .build();
     }
