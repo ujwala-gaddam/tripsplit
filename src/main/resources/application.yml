@@ -68,6 +68,9 @@ app:
     allowed-methods: GET,POST,PUT,PATCH,DELETE,OPTIONS
     allowed-headers: Authorization,Content-Type,X-Requested-With,Accept,Origin
     max-age: 3600
+  logging:
+    aspect:
+      enabled: true
 
 # OpenAPI / Swagger
 springdoc:
@@ -89,6 +92,16 @@ logging:
     org.springframework.security: INFO
     org.hibernate.SQL: WARN
     org.hibernate.type.descriptor.sql: WARN
+
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %highlight(%-5level) %cyan(%logger{36}) - %msg%n"
+    file: "%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n"
+
+  file:
+    name: logs/tripsplit.log
+    max-size: 50MB
+    max-history: 30
+    total-size-cap: 2GB
 
 ---
 # Development profile
