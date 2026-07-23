@@ -1,3 +1,4 @@
+D:\1..project\tripsplit\src\main\java\com\tripsplit\annotation\StrongPassword.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\config\CorsConfig.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\config\LoggingAspect.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\config\OpenApiConfig.java
@@ -51,7 +52,13 @@ D:\1..project\tripsplit\src\main\java\com\tripsplit\repository\package-info.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\repository\ReceiptRepository.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\repository\SettlementRepository.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\repository\UserRepository.java
+D:\1..project\tripsplit\src\main\java\com\tripsplit\security\CustomUserDetailsService.java
+D:\1..project\tripsplit\src\main\java\com\tripsplit\security\JwtAuthenticationFilter.java
+D:\1..project\tripsplit\src\main\java\com\tripsplit\security\JwtTokenProvider.java
+D:\1..project\tripsplit\src\main\java\com\tripsplit\security\RateLimitingFilter.java
+D:\1..project\tripsplit\src\main\java\com\tripsplit\security\RestAuthenticationEntryPoint.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\security\SecurityConfig.java
+D:\1..project\tripsplit\src\main\java\com\tripsplit\security\UserPrincipal.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\service\ActivityService.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\service\DashboardService.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\service\ExpenseService.java
@@ -63,3 +70,4 @@ D:\1..project\tripsplit\src\main\java\com\tripsplit\service\SettlementService.ja
 D:\1..project\tripsplit\src\main\java\com\tripsplit\TripSplitApplication.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\util\package-info.java
 D:\1..project\tripsplit\src\main\java\com\tripsplit\util\SecurityUtil.java
+D:\1..project\tripsplit\src\main\java\com\tripsplit\validation\PasswordPolicyValidator.java

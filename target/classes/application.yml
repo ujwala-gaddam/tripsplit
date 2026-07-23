@@ -66,8 +66,14 @@ app:
   cors:
     allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:3000,http://localhost:5173}
     allowed-methods: GET,POST,PUT,PATCH,DELETE,OPTIONS
-    allowed-headers: Authorization,Content-Type,X-Requested-With,Accept,Origin
+    allowed-headers: Authorization,Content-Type,X-Requested-With,Accept,Origin,Cache-Control
+    exposed-headers: Authorization,Content-Disposition
     max-age: 3600
+  rate-limit:
+    # Token bucket: allow up to 100 requests per client, refilling 50 tokens every 60 seconds
+    capacity: 100
+    refill-tokens: 50
+    refill-period-seconds: 60
   logging:
     aspect:
       enabled: true
@@ -90,6 +96,7 @@ logging:
     root: INFO
     com.tripsplit: DEBUG
     org.springframework.security: INFO
+    org.springframework.web.cors: DEBUG
     org.hibernate.SQL: WARN
     org.hibernate.type.descriptor.sql: WARN
 

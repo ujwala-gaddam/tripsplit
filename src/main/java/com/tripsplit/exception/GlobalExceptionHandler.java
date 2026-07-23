@@ -1,6 +1,9 @@
 package com.tripsplit.exception;
 
 import com.tripsplit.dto.response.ApiResponse;
+import io.jsonwebtoken.ExpiredJwtException;
+import io.jsonwebtoken.MalformedJwtException;
+import io.jsonwebtoken.security.SecurityException;
 import jakarta.validation.ConstraintViolationException;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.http.HttpStatus;
@@ -8,6 +11,7 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.http.converter.HttpMessageNotReadableException;
 import org.springframework.security.access.AccessDeniedException;
 import org.springframework.security.authentication.BadCredentialsException;
+import org.springframework.security.authentication.LockedException;
 import org.springframework.validation.FieldError;
 import org.springframework.web.bind.MethodArgumentNotValidException;
 import org.springframework.web.bind.MissingServletRequestParameterException;
@@ -81,6 +85,43 @@ public class GlobalExceptionHandler {
             BadCredentialsException ex, WebRequest request) {
         log.warn("Bad credentials: {}", ex.getMessage());
         return buildErrorResponse(HttpStatus.UNAUTHORIZED, "BAD_CREDENTIALS", "Invalid credentials", request);
+    }
+
+    @ExceptionHandler(LockedException.class)
+    public ResponseEntity<ApiResponse<Void>> handleLockedException(
+            LockedException ex, WebRequest request) {
+        log.warn("Account locked: {}", ex.getMessage());
+        return buildErrorResponse(HttpStatus.TOO_MANY_REQUESTS, "ACCOUNT_LOCKED",
+                "Account is temporarily locked due to multiple failed login attempts. Please try again later.",
+                request);
+    }
+
+    // ──────────────────────────────────────────────
+    // JWT exceptions
+    // ──────────────────────────────────────────────
+
+    @ExceptionHandler(ExpiredJwtException.class)
+    public ResponseEntity<ApiResponse<Void>> handleExpiredJwtException(
+            ExpiredJwtException ex, WebRequest request) {
+        log.warn("JWT token expired: {}", ex.getMessage());
+        return buildErrorResponse(HttpStatus.UNAUTHORIZED, "TOKEN_EXPIRED",
+                "JWT token has expired. Please authenticate again.", request);
+    }
+
+    @ExceptionHandler(MalformedJwtException.class)
+    public ResponseEntity<ApiResponse<Void>> handleMalformedJwtException(
+            MalformedJwtException ex, WebRequest request) {
+        log.warn("Malformed JWT token: {}", ex.getMessage());
+        return buildErrorResponse(HttpStatus.UNAUTHORIZED, "INVALID_TOKEN",
+                "Malformed JWT token.", request);
+    }
+
+    @ExceptionHandler(SecurityException.class)
+    public ResponseEntity<ApiResponse<Void>> handleJwtSecurityException(
+            SecurityException ex, WebRequest request) {
+        log.warn("JWT security exception: {}", ex.getMessage());
+        return buildErrorResponse(HttpStatus.UNAUTHORIZED, "INVALID_TOKEN_SIGNATURE",
+                "Invalid JWT signature.", request);
     }
 
     // ──────────────────────────────────────────────

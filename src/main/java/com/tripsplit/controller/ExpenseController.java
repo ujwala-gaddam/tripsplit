@@ -19,6 +19,7 @@ import org.springframework.data.domain.Pageable;
 import org.springframework.data.domain.Sort;
 import org.springframework.format.annotation.DateTimeFormat;
 import org.springframework.http.ResponseEntity;
+import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.*;
 
 import java.math.BigDecimal;
@@ -30,6 +31,7 @@ import java.time.LocalDateTime;
 @RequiredArgsConstructor
 @Tag(name = "Expenses", description = "Expense search and filter APIs")
 @SecurityRequirement(name = "Bearer Authentication")
+@PreAuthorize("hasRole('USER')")
 public class ExpenseController {
 
     private final ExpenseService expenseService;
